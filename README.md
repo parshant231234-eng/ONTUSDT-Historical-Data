@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `ONTUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `102` months
-- **Total Candles:** `4,452,539` 1-minute candles
-- **Historical Range:** `2018-06-08 07:00:00` to `2026-11-28 23:59:00` (UTC)
+- **Total Months:** `103` months
+- **Total Candles:** `4,459,739` 1-minute candles
+- **Historical Range:** `2018-06-08 07:00:00` to `2026-12-05 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
@@ -33,7 +33,7 @@ Load any month directly from GitHub's raw CDN without cloning the repository:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/parshant231234-eng/ONTUSDT-Historical-Data/main/1m/2026/11/ONTUSDT_1m_2026-11.csv"
+url = "https://raw.githubusercontent.com/parshant231234-eng/ONTUSDT-Historical-Data/main/1m/2026/12/ONTUSDT_1m_2026-12.csv"
 df = pd.read_csv(url)
 print(df.head())
 ```
